@@ -14,7 +14,7 @@ namespace ConsoleApp17
                 return book.ISBN;
             };
             Func<Book,DateTime> date = (book) => book.PublicationDate;
-            //
+            
 
             // Book b=new Book("aaa","aa",DateTime.Now,"aa",11);
 
